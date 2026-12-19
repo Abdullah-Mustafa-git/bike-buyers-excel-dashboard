@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3864,50:2F5597,100:5B9BD5&height=160&section=header&text=Bike%20Buyers%20Dashboard&fontColor=ffffff&fontSize=40&fontAlignY=40&desc=Excel%20Data%20Analysis%20Project%20%C2%B7%20Pivot%20Tables%20%26%20Slicers&descSize=16&descAlignY=62" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3864,50:2F5597,100:5B9BD5&height=160&section=header&text=Bike%20Buyers%20Dashboard&fontColor=ffffff&fontSize=40&fontAlignY=40&desc=Excel%20Data%20Analysis%20Project%20%C2%B7%20Pivot%20Tables%20And%20Slicers&descSize=16&descAlignY=62" width="100%" />
 
 ![Excel](https://img.shields.io/badge/Excel-2F5597?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Pivot Tables](https://img.shields.io/badge/Pivot%20Tables-4472C4?style=for-the-badge)
